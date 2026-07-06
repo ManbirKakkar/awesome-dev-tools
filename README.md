@@ -76,6 +76,7 @@ A curated list of awesome general development tools and utilities.
 - [Obsidian](https://obsidian.md/) - Knowledge base
 - [Linear](https://linear.app/) - Issue tracking
 - [Jira](https://www.atlassian.com/software/jira) - Project management
+- [DevBox Tools](https://devbox.tools/) - Free browser-based developer toolbox with 58+ utilities
 
 ## Contributing
 
