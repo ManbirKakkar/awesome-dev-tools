@@ -30,6 +30,7 @@ A curated list of awesome general development tools and utilities.
 
 ## API Development
 
+- [BestJSON](https://bestjson.com/) - Browser-local JSON formatting, validation, repair preview, and comparison
 - [Postman](https://www.postman.com/) - API development environment
 - [Insomnia](https://insomnia.rest/) - API client
 - [Swagger](https://swagger.io/) - API documentation
